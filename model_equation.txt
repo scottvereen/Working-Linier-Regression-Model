@@ -1,0 +1,11 @@
+Predicted_RUL = 
+6000 
++ (-150 * aircraft_age_years)
++ (-0.12 * total_flight_hours)
++ (-4000 * avg_vibration_main_g)
++ (-20 * high_torque_percent)
++ (-180 * unplanned_maint_events_12m)
++ (-50 * desert_dust_index)
++ (-10 * avg_fh_per_month)
++ (-8 * overwater_percent)
++ (300 * model_variant)

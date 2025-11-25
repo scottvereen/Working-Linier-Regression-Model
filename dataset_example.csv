@@ -1,0 +1,5 @@
+helicopter_id,aircraft_age_years,total_flight_hours,avg_vibration_main_g,high_torque_percent,unplanned_maint_events_12m,desert_dust_index,avg_fh_per_month,overwater_percent,model_variant,RUL_hours
+H1,12,6400,0.42,35,4,8,26,15,1,1800
+H2,9,4800,0.31,18,2,3,22,10,0,3400
+H3,15,8900,0.55,45,7,10,18,20,1,900
+H4,7,3600,0.28,12,1,2,29,8,0,4200
